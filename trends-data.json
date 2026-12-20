@@ -1,15 +1,15 @@
 {
   "search_metadata": {
-    "id": "6b26669898cf6546ffa373c1",
+    "id": "6b27ba0fa29fed47c9598ca0",
     "status": "Success",
-    "json_endpoint": "https://serpapi.com/searches/sDfJXlD68bc3S-6RoIByGS1JFq8-wa9qvfadZpz85Uw/6b26669898cf6546ffa373c1.json",
-    "markdown_endpoint": "https://serpapi.com/searches/sDfJXlD68bc3S-6RoIByGS1JFq8-wa9qvfadZpz85Uw/6b26669898cf6546ffa373c1.md",
-    "created_at": "2026-12-19 11:12:24 UTC",
-    "processed_at": "2026-12-19 11:12:24 UTC",
+    "json_endpoint": "https://serpapi.com/searches/5f5NkQVMsl2_HFmLXUbeimLjt8giHhDs15nlNaunvP8/6b27ba0fa29fed47c9598ca0.json",
+    "markdown_endpoint": "https://serpapi.com/searches/5f5NkQVMsl2_HFmLXUbeimLjt8giHhDs15nlNaunvP8/6b27ba0fa29fed47c9598ca0.md",
+    "created_at": "2026-12-20 11:20:47 UTC",
+    "processed_at": "2026-12-20 11:20:47 UTC",
     "google_trends_url": "https://trends.google.com/trends/embed/explore/TIMESERIES?hl=en&tz=420&req=%7B%22comparisonItem%22%3A%5B%7B%22keyword%22%3A%22data+centers%22%2C%22geo%22%3A%22US%22%2C%22time%22%3A%22today+12-m%22%7D%2C%7B%22keyword%22%3A%22AI+regulation%22%2C%22geo%22%3A%22US%22%2C%22time%22%3A%22today+12-m%22%7D%2C%7B%22keyword%22%3A%22nuclear+energy%22%2C%22geo%22%3A%22US%22%2C%22time%22%3A%22today+12-m%22%7D%2C%7B%22keyword%22%3A%22antitrust%22%2C%22geo%22%3A%22US%22%2C%22time%22%3A%22today+12-m%22%7D%2C%7B%22keyword%22%3A%22deepfake%22%2C%22geo%22%3A%22US%22%2C%22time%22%3A%22today+12-m%22%7D%5D%2C%22category%22%3A0%2C%22property%22%3A%22%22%7D",
-    "raw_html_file": "https://serpapi.com/searches/sDfJXlD68bc3S-6RoIByGS1JFq8-wa9qvfadZpz85Uw/6b26669898cf6546ffa373c1.html",
-    "prettify_html_file": "https://serpapi.com/searches/sDfJXlD68bc3S-6RoIByGS1JFq8-wa9qvfadZpz85Uw/6b26669898cf6546ffa373c1.prettify",
-    "total_time_taken": 1.64
+    "raw_html_file": "https://serpapi.com/searches/5f5NkQVMsl2_HFmLXUbeimLjt8giHhDs15nlNaunvP8/6b27ba0fa29fed47c9598ca0.html",
+    "prettify_html_file": "https://serpapi.com/searches/5f5NkQVMsl2_HFmLXUbeimLjt8giHhDs15nlNaunvP8/6b27ba0fa29fed47c9598ca0.prettify",
+    "total_time_taken": 2.55
   },
   "search_parameters": {
     "engine": "google_trends",
@@ -35,14 +35,14 @@
           {
             "query": "AI regulation",
             "query_index": 1,
-            "value": "17",
-            "extracted_value": 17
+            "value": "18",
+            "extracted_value": 18
           },
           {
             "query": "nuclear energy",
             "query_index": 2,
-            "value": "15",
-            "extracted_value": 15
+            "value": "16",
+            "extracted_value": 16
           },
           {
             "query": "antitrust",
@@ -71,8 +71,8 @@
           {
             "query": "AI regulation",
             "query_index": 1,
-            "value": "15",
-            "extracted_value": 15
+            "value": "16",
+            "extracted_value": 16
           },
           {
             "query": "nuclear energy",
@@ -137,8 +137,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "26",
-            "extracted_value": 26
+            "value": "27",
+            "extracted_value": 27
           },
           {
             "query": "AI regulation",
@@ -155,8 +155,8 @@
           {
             "query": "antitrust",
             "query_index": 3,
-            "value": "10",
-            "extracted_value": 10
+            "value": "9",
+            "extracted_value": 9
           },
           {
             "query": "deepfake",
@@ -173,8 +173,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "32",
-            "extracted_value": 32
+            "value": "31",
+            "extracted_value": 31
           },
           {
             "query": "AI regulation",
@@ -185,8 +185,8 @@
           {
             "query": "nuclear energy",
             "query_index": 2,
-            "value": "16",
-            "extracted_value": 16
+            "value": "18",
+            "extracted_value": 18
           },
           {
             "query": "antitrust",
@@ -221,8 +221,8 @@
           {
             "query": "nuclear energy",
             "query_index": 2,
-            "value": "15",
-            "extracted_value": 15
+            "value": "16",
+            "extracted_value": 16
           },
           {
             "query": "antitrust",
@@ -245,20 +245,20 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "32",
-            "extracted_value": 32
+            "value": "33",
+            "extracted_value": 33
           },
           {
             "query": "AI regulation",
             "query_index": 1,
-            "value": "13",
-            "extracted_value": 13
+            "value": "14",
+            "extracted_value": 14
           },
           {
             "query": "nuclear energy",
             "query_index": 2,
-            "value": "16",
-            "extracted_value": 16
+            "value": "17",
+            "extracted_value": 17
           },
           {
             "query": "antitrust",
@@ -287,14 +287,14 @@
           {
             "query": "AI regulation",
             "query_index": 1,
-            "value": "12",
-            "extracted_value": 12
+            "value": "13",
+            "extracted_value": 13
           },
           {
             "query": "nuclear energy",
             "query_index": 2,
-            "value": "20",
-            "extracted_value": 20
+            "value": "21",
+            "extracted_value": 21
           },
           {
             "query": "antitrust",
@@ -335,8 +335,8 @@
           {
             "query": "antitrust",
             "query_index": 3,
-            "value": "15",
-            "extracted_value": 15
+            "value": "16",
+            "extracted_value": 16
           },
           {
             "query": "deepfake",
@@ -389,26 +389,26 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "43",
-            "extracted_value": 43
+            "value": "47",
+            "extracted_value": 47
           },
           {
             "query": "AI regulation",
             "query_index": 1,
-            "value": "14",
-            "extracted_value": 14
+            "value": "15",
+            "extracted_value": 15
           },
           {
             "query": "nuclear energy",
             "query_index": 2,
-            "value": "20",
-            "extracted_value": 20
+            "value": "19",
+            "extracted_value": 19
           },
           {
             "query": "antitrust",
             "query_index": 3,
-            "value": "15",
-            "extracted_value": 15
+            "value": "16",
+            "extracted_value": 16
           },
           {
             "query": "deepfake",
@@ -449,8 +449,8 @@
           {
             "query": "deepfake",
             "query_index": 4,
-            "value": "14",
-            "extracted_value": 14
+            "value": "15",
+            "extracted_value": 15
           }
         ]
       },
@@ -473,14 +473,14 @@
           {
             "query": "nuclear energy",
             "query_index": 2,
-            "value": "19",
-            "extracted_value": 19
+            "value": "20",
+            "extracted_value": 20
           },
           {
             "query": "antitrust",
             "query_index": 3,
-            "value": "12",
-            "extracted_value": 12
+            "value": "13",
+            "extracted_value": 13
           },
           {
             "query": "deepfake",
@@ -515,14 +515,14 @@
           {
             "query": "antitrust",
             "query_index": 3,
-            "value": "13",
-            "extracted_value": 13
+            "value": "14",
+            "extracted_value": 14
           },
           {
             "query": "deepfake",
             "query_index": 4,
-            "value": "16",
-            "extracted_value": 16
+            "value": "17",
+            "extracted_value": 17
           }
         ]
       },
@@ -533,14 +533,14 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "43",
-            "extracted_value": 43
+            "value": "44",
+            "extracted_value": 44
           },
           {
             "query": "AI regulation",
             "query_index": 1,
-            "value": "15",
-            "extracted_value": 15
+            "value": "16",
+            "extracted_value": 16
           },
           {
             "query": "nuclear energy",
@@ -569,8 +569,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "41",
-            "extracted_value": 41
+            "value": "43",
+            "extracted_value": 43
           },
           {
             "query": "AI regulation",
@@ -605,20 +605,20 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "44",
-            "extracted_value": 44
+            "value": "45",
+            "extracted_value": 45
           },
           {
             "query": "AI regulation",
             "query_index": 1,
-            "value": "14",
-            "extracted_value": 14
+            "value": "15",
+            "extracted_value": 15
           },
           {
             "query": "nuclear energy",
             "query_index": 2,
-            "value": "16",
-            "extracted_value": 16
+            "value": "18",
+            "extracted_value": 18
           },
           {
             "query": "antitrust",
@@ -647,26 +647,26 @@
           {
             "query": "AI regulation",
             "query_index": 1,
-            "value": "15",
-            "extracted_value": 15
+            "value": "17",
+            "extracted_value": 17
           },
           {
             "query": "nuclear energy",
             "query_index": 2,
-            "value": "20",
-            "extracted_value": 20
+            "value": "19",
+            "extracted_value": 19
           },
           {
             "query": "antitrust",
             "query_index": 3,
-            "value": "15",
-            "extracted_value": 15
+            "value": "16",
+            "extracted_value": 16
           },
           {
             "query": "deepfake",
             "query_index": 4,
-            "value": "15",
-            "extracted_value": 15
+            "value": "14",
+            "extracted_value": 14
           }
         ]
       },
@@ -677,20 +677,20 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "56",
-            "extracted_value": 56
+            "value": "54",
+            "extracted_value": 54
           },
           {
             "query": "AI regulation",
             "query_index": 1,
-            "value": "17",
-            "extracted_value": 17
+            "value": "15",
+            "extracted_value": 15
           },
           {
             "query": "nuclear energy",
             "query_index": 2,
-            "value": "19",
-            "extracted_value": 19
+            "value": "20",
+            "extracted_value": 20
           },
           {
             "query": "antitrust",
@@ -713,14 +713,14 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "52",
-            "extracted_value": 52
+            "value": "53",
+            "extracted_value": 53
           },
           {
             "query": "AI regulation",
             "query_index": 1,
-            "value": "14",
-            "extracted_value": 14
+            "value": "23",
+            "extracted_value": 23
           },
           {
             "query": "nuclear energy",
@@ -749,8 +749,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "58",
-            "extracted_value": 58
+            "value": "59",
+            "extracted_value": 59
           },
           {
             "query": "AI regulation",
@@ -767,8 +767,8 @@
           {
             "query": "antitrust",
             "query_index": 3,
-            "value": "15",
-            "extracted_value": 15
+            "value": "16",
+            "extracted_value": 16
           },
           {
             "query": "deepfake",
@@ -785,8 +785,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "81",
-            "extracted_value": 81
+            "value": "83",
+            "extracted_value": 83
           },
           {
             "query": "AI regulation",
@@ -821,8 +821,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "93",
-            "extracted_value": 93
+            "value": "96",
+            "extracted_value": 96
           },
           {
             "query": "AI regulation",
@@ -833,8 +833,8 @@
           {
             "query": "nuclear energy",
             "query_index": 2,
-            "value": "18",
-            "extracted_value": 18
+            "value": "17",
+            "extracted_value": 17
           },
           {
             "query": "antitrust",
@@ -857,14 +857,14 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "94",
-            "extracted_value": 94
+            "value": "96",
+            "extracted_value": 96
           },
           {
             "query": "AI regulation",
             "query_index": 1,
-            "value": "16",
-            "extracted_value": 16
+            "value": "17",
+            "extracted_value": 17
           },
           {
             "query": "nuclear energy",
@@ -899,14 +899,14 @@
           {
             "query": "AI regulation",
             "query_index": 1,
-            "value": "19",
-            "extracted_value": 19
+            "value": "18",
+            "extracted_value": 18
           },
           {
             "query": "nuclear energy",
             "query_index": 2,
-            "value": "15",
-            "extracted_value": 15
+            "value": "14",
+            "extracted_value": 14
           },
           {
             "query": "antitrust",
@@ -935,8 +935,8 @@
           {
             "query": "AI regulation",
             "query_index": 1,
-            "value": "20",
-            "extracted_value": 20
+            "value": "19",
+            "extracted_value": 19
           },
           {
             "query": "nuclear energy",
@@ -965,8 +965,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "66",
-            "extracted_value": 66
+            "value": "69",
+            "extracted_value": 69
           },
           {
             "query": "AI regulation",
@@ -977,8 +977,8 @@
           {
             "query": "nuclear energy",
             "query_index": 2,
-            "value": "11",
-            "extracted_value": 11
+            "value": "12",
+            "extracted_value": 12
           },
           {
             "query": "antitrust",
@@ -1001,8 +1001,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "74",
-            "extracted_value": 74
+            "value": "76",
+            "extracted_value": 76
           },
           {
             "query": "AI regulation",
@@ -1019,8 +1019,8 @@
           {
             "query": "antitrust",
             "query_index": 3,
-            "value": "14",
-            "extracted_value": 14
+            "value": "15",
+            "extracted_value": 15
           },
           {
             "query": "deepfake",
@@ -1037,20 +1037,20 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "73",
-            "extracted_value": 73
+            "value": "76",
+            "extracted_value": 76
           },
           {
             "query": "AI regulation",
             "query_index": 1,
-            "value": "24",
-            "extracted_value": 24
+            "value": "22",
+            "extracted_value": 22
           },
           {
             "query": "nuclear energy",
             "query_index": 2,
-            "value": "10",
-            "extracted_value": 10
+            "value": "11",
+            "extracted_value": 11
           },
           {
             "query": "antitrust",
@@ -1097,8 +1097,8 @@
           {
             "query": "deepfake",
             "query_index": 4,
-            "value": "13",
-            "extracted_value": 13
+            "value": "14",
+            "extracted_value": 14
           }
         ]
       },
@@ -1127,8 +1127,8 @@
           {
             "query": "antitrust",
             "query_index": 3,
-            "value": "9",
-            "extracted_value": 9
+            "value": "8",
+            "extracted_value": 8
           },
           {
             "query": "deepfake",
@@ -1145,8 +1145,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "67",
-            "extracted_value": 67
+            "value": "71",
+            "extracted_value": 71
           },
           {
             "query": "AI regulation",
@@ -1169,8 +1169,8 @@
           {
             "query": "deepfake",
             "query_index": 4,
-            "value": "6",
-            "extracted_value": 6
+            "value": "7",
+            "extracted_value": 7
           }
         ]
       },
@@ -1187,8 +1187,8 @@
           {
             "query": "AI regulation",
             "query_index": 1,
-            "value": "5",
-            "extracted_value": 5
+            "value": "6",
+            "extracted_value": 6
           },
           {
             "query": "nuclear energy",
@@ -1217,8 +1217,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "63",
-            "extracted_value": 63
+            "value": "66",
+            "extracted_value": 66
           },
           {
             "query": "AI regulation",
@@ -1253,8 +1253,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "60",
-            "extracted_value": 60
+            "value": "59",
+            "extracted_value": 59
           },
           {
             "query": "AI regulation",
@@ -1289,8 +1289,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "59",
-            "extracted_value": 59
+            "value": "60",
+            "extracted_value": 60
           },
           {
             "query": "AI regulation",
@@ -1361,8 +1361,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "63",
-            "extracted_value": 63
+            "value": "66",
+            "extracted_value": 66
           },
           {
             "query": "AI regulation",
@@ -1397,8 +1397,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "48",
-            "extracted_value": 48
+            "value": "49",
+            "extracted_value": 49
           },
           {
             "query": "AI regulation",
@@ -1433,8 +1433,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "56",
-            "extracted_value": 56
+            "value": "54",
+            "extracted_value": 54
           },
           {
             "query": "AI regulation",
@@ -1469,8 +1469,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "51",
-            "extracted_value": 51
+            "value": "48",
+            "extracted_value": 48
           },
           {
             "query": "AI regulation",
@@ -1481,8 +1481,8 @@
           {
             "query": "nuclear energy",
             "query_index": 2,
-            "value": "12",
-            "extracted_value": 12
+            "value": "13",
+            "extracted_value": 13
           },
           {
             "query": "antitrust",
@@ -1505,8 +1505,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "47",
-            "extracted_value": 47
+            "value": "46",
+            "extracted_value": 46
           },
           {
             "query": "AI regulation",
@@ -1523,8 +1523,8 @@
           {
             "query": "antitrust",
             "query_index": 3,
-            "value": "29",
-            "extracted_value": 29
+            "value": "27",
+            "extracted_value": 27
           },
           {
             "query": "deepfake",
@@ -1541,8 +1541,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "51",
-            "extracted_value": 51
+            "value": "46",
+            "extracted_value": 46
           },
           {
             "query": "AI regulation",
@@ -1577,8 +1577,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "56",
-            "extracted_value": 56
+            "value": "54",
+            "extracted_value": 54
           },
           {
             "query": "AI regulation",
@@ -1631,8 +1631,8 @@
           {
             "query": "antitrust",
             "query_index": 3,
-            "value": "7",
-            "extracted_value": 7
+            "value": "8",
+            "extracted_value": 8
           },
           {
             "query": "deepfake",
@@ -1649,8 +1649,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "52",
-            "extracted_value": 52
+            "value": "53",
+            "extracted_value": 53
           },
           {
             "query": "AI regulation",
@@ -1685,8 +1685,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "79",
-            "extracted_value": 79
+            "value": "78",
+            "extracted_value": 78
           },
           {
             "query": "AI regulation",
@@ -1709,8 +1709,8 @@
           {
             "query": "deepfake",
             "query_index": 4,
-            "value": "7",
-            "extracted_value": 7
+            "value": "6",
+            "extracted_value": 6
           }
         ]
       },
@@ -1721,8 +1721,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "49",
-            "extracted_value": 49
+            "value": "48",
+            "extracted_value": 48
           },
           {
             "query": "AI regulation",
@@ -1757,8 +1757,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "45",
-            "extracted_value": 45
+            "value": "47",
+            "extracted_value": 47
           },
           {
             "query": "AI regulation",
@@ -1793,8 +1793,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "33",
-            "extracted_value": 33
+            "value": "32",
+            "extracted_value": 32
           },
           {
             "query": "AI regulation",
@@ -1805,8 +1805,8 @@
           {
             "query": "nuclear energy",
             "query_index": 2,
-            "value": "5",
-            "extracted_value": 5
+            "value": "4",
+            "extracted_value": 4
           },
           {
             "query": "antitrust",
@@ -1829,8 +1829,8 @@
           {
             "query": "data centers",
             "query_index": 0,
-            "value": "35",
-            "extracted_value": 35
+            "value": "37",
+            "extracted_value": 37
           },
           {
             "query": "AI regulation",
@@ -1897,7 +1897,6 @@
       {
         "date": "Dec 13 – 19, 2026",
         "timestamp": "1797120000",
-        "partial_data": true,
         "values": [
           {
             "query": "data centers",
@@ -1926,8 +1925,45 @@
           {
             "query": "deepfake",
             "query_index": 4,
-            "value": "5",
-            "extracted_value": 5
+            "value": "4",
+            "extracted_value": 4
+          }
+        ]
+      },
+      {
+        "date": "Dec 20 – 26, 2026",
+        "timestamp": "1797724800",
+        "partial_data": true,
+        "values": [
+          {
+            "query": "data centers",
+            "query_index": 0,
+            "value": "19",
+            "extracted_value": 19
+          },
+          {
+            "query": "AI regulation",
+            "query_index": 1,
+            "value": "1",
+            "extracted_value": 1
+          },
+          {
+            "query": "nuclear energy",
+            "query_index": 2,
+            "value": "2",
+            "extracted_value": 2
+          },
+          {
+            "query": "antitrust",
+            "query_index": 3,
+            "value": "2",
+            "extracted_value": 2
+          },
+          {
+            "query": "deepfake",
+            "query_index": 4,
+            "value": "6",
+            "extracted_value": 6
           }
         ]
       }
